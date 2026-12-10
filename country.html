@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Економічна безпека Норвегії — аналіз</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏔️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:wght@600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html">Економічна безпека Норвегії</a>
+  <button class="burger" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+  <nav class="menu">
+    <a href="index.html">Про автора</a>
+    <a href="country.html" class="active">Аналіз країни</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h1>Економічна безпека Норвегії</h1>
+      <p class="lead">Країна фіордів, нафти і найбільшого у світі суверенного фонду. Аналіз продовольчої, демографічної, зовнішньоекономічної, інноваційної, соціальної та фінансової безпеки.</p>
+    </div>
+    <div>
+      <div class="globe-wrap"><svg id="globe" viewBox="0 0 400 400" role="img" aria-label="Глобус, на якому виділено Норвегію"></svg></div>
+      <p class="globe-cap">Норвегія виділена світлим кольором</p>
+    </div>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Загальна інформація</h2>
+    <dl class="facts">
+      <dt>Столиця</dt><dd>Осло</dd>
+      <dt>Населення</dt><dd>≈ 5,5 млн осіб (OECD, 2022)</dd>
+      <dt>Державний устрій</dt><dd>Конституційна монархія, парламентська демократія</dd>
+      <dt>Валюта</dt><dd>Норвезька крона (NOK)</dd>
+      <dt>Міжнародне членство</dt><dd>НАТО, ООН, OECD, Європейська економічна зона (не член ЄС)</dd>
+      <dt>Основа економіки</dt><dd>Нафта і газ, рибальство та аквакультура, судноплавство, гідроенергетика</dd>
+      <dt>Особливість</dt><dd>Державний пенсійний фонд «Global», що накопичує нафтові доходи</dd>
+    </dl>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Макроекономічні показники</h2>
+    <div class="scroll"><table id="macro"></table></div>
+    <div class="chart-box" style="margin-top:1rem"><canvas id="macroChart"></canvas></div>
+    <p class="note">У 2023 році ВВП у доларах знизився передусім через падіння цін на газ після рекордного 2022 року та послаблення крони.</p>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Показники економічної безпеки та порогові значення</h2>
+    <div class="scroll">
+      <table id="summary">
+        <thead><tr><th>Складова</th><th>Показник</th><th>Період</th><th>Середнє</th><th>Інтервал</th><th>Рівень</th><th>Тенденція</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Динаміка показників</h2>
+    <p class="hint">Оберіть показник. Пунктирна лінія — порогове значення.</p>
+    <div class="chips" id="chips"></div>
+    <div class="chart-box"><canvas id="chart"></canvas></div>
+    <p id="chartNote" class="note"></p>
+    <div class="scroll"><table id="yearly"></table></div>
+  </section>
+
+  <section class="grid2">
+    <div class="panel good reveal">
+      <h2>Безпечні тенденції</h2>
+      <ul>
+        <li>Тривалість життя жінок (84,5 року) і чоловіків (81,2 року) — на оптимальному рівні та зростає.</li>
+        <li>Смертність немовлят — одна з найнижчих у світі (1,8–2,2 на 1000), оптимальний рівень.</li>
+        <li>Стабільно низьке безробіття (3,3–4,4 %) і помірний державний борг (36–44 % ВВП).</li>
+      </ul>
+    </div>
+    <div class="panel bad reveal">
+      <h2>Небезпечні тенденції</h2>
+      <ul>
+        <li>Коефіцієнт покриття імпорту експортом (у середньому 1,32) — у небезпечному інтервалі через надмірну залежність від експорту енергоносіїв.</li>
+        <li>Витрати на дослідження і розробки знизилися з 2,24 % ВВП у 2020 році до 1,85 % у 2023 році.</li>
+        <li>Співвідношення доходів 10 % найбагатших і найбідніших (6,6) — на критичному рівні.</li>
+        <li>Урожайність нестабільна: різкі провали у 2018 і 2023 роках (посухи).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Основні загрози економічній безпеці</h2>
+    <ol>
+      <li><strong>Сировинна залежність.</strong> Експорт і бюджет значною мірою залежать від нафти й газу, ціни на які коливаються.</li>
+      <li><strong>Енергетичний перехід.</strong> Зниження світового попиту на викопне паливо в довгостроковій перспективі загрожує головному джерелу доходів.</li>
+      <li><strong>Скорочення інновацій.</strong> Падіння витрат на дослідження і розробки ускладнює диверсифікацію економіки.</li>
+      <li><strong>Соціальна нерівність.</strong> Розрив у доходах перебуває на критичному рівні.</li>
+      <li><strong>Продовольча вразливість.</strong> Суворий клімат і посухи роблять урожайність нестабільною, частину продовольства країна імпортує.</li>
+    </ol>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Висновок</h2>
+    <p>Економічна безпека Норвегії загалом перебуває на високому рівні. Найсильніші складові — демографічна та фінансова: тривалість життя оптимальна, смертність немовлят мінімальна, державний борг помірний, а нафтовий фонд створює значний запас міцності. Слабкі місця — надмірна залежність від експорту енергоносіїв, скорочення витрат на науку та критичний рівень нерівності доходів. Пріоритетами є диверсифікація економіки, підтримка інновацій і соціальна політика, спрямована на зменшення розриву в доходах.</p>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Джерела даних</h2>
+    <ul>
+      <li><a href="https://data.worldbank.org/country/norway" target="_blank" rel="noopener">Світовий банк — World Development Indicators (Norway)</a></li>
+      <li><a href="https://www.imf.org/en/news/articles/2024/09/17/pr-24333-norway-imf-executive-board-concludes-2024-article-iv-consultation" target="_blank" rel="noopener">МВФ — Article IV Consultation with Norway, 2024</a></li>
+      <li><a href="https://www.oecd.org/en/publications/oecd-economic-surveys-norway-2024_cb13475f-en.html" target="_blank" rel="noopener">OECD Economic Surveys: Norway 2024</a></li>
+      <li><a href="https://www.ssb.no/en" target="_blank" rel="noopener">Statistics Norway (SSB) — національна статистична служба</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>© <span class="year">2026</span> Шумал Анна Володимирівна</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
